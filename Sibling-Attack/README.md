@@ -34,7 +34,7 @@ This should print `True`.
 
 ## Model Weights
 
-The model weights are provided as a zip file (weight.zip). Before running either attack,
+The model weights are provided as a zip file (weight.zip - https://drive.google.com/file/d/1Ug8g_0TlAV9YgIzQDgJH9iDAo_4Hs8Fd/view?usp=sharing). Before running either attack,
 extract the weights zip and place the `.pth` files in:
 
 ```text
